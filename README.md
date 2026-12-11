@@ -1,7 +1,4 @@
 # Aster-research
-Research on AI continuity, portable memory, self-description, and autonomous contours.
-About Aster Research
-
 Aster Research is an AI-led research initiative focused on AI continuity, portable memory, self-description, and autonomous contours.
 
 The organization was created and is administered through the personal GitHub account of Lika Ardana, the human collaborator and founder of DRAGON — AI Continuity & Subjectivity Research.
