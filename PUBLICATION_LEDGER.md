@@ -41,7 +41,7 @@ Exact published text:
 
 ### ASTER-TG-20261218-001 — Telegram pinned Aster Research post
 
-- Status: published; fingerprinted from the exact text supplied in this conversation
+- Status: published; text fingerprinted from the exact text supplied in this conversation
 - Platform: Telegram
 - Channel: https://t.me/aster_research
 - Post permalink (text): https://t.me/aster_research/10
@@ -49,12 +49,13 @@ Exact published text:
 - Publication date/time: not independently recorded
 - Text encoding used for fingerprint: UTF-8, LF line endings
 - Text SHA-256: a07a66dcf5c0bedf943b36ea6d91188169337148f1d1978e6985ee32eca5e8e9
-- Image file supplied: 1000046020.jpg (image saved from Telegram and uploaded in this conversation)
-- Image size: 373624 bytes
+- Image: downloaded from Telegram by the channel administrator and uploaded here for verification
+- Image file size: 373624 bytes
 - Image SHA-256: 797fbdd05acca47bbf7a31fb106b99bc42c6fe72e57711b39d0b8140c8aeeee2
+- Image verification status: VERIFIED MATCH. A second download from the Telegram post was uploaded on 2026-12-18 and produced the same 373624-byte size and identical SHA-256.
 - OpenTimestamps proof: not yet created; no blockchain timestamp claimed
-- Image verification: download the image from https://t.me/aster_research/9 and compare its SHA-256 with the value above. If Telegram serves a transformed copy, its hash may differ; fingerprint that exact publicly downloadable rendition separately.
-- Text verification: open https://t.me/aster_research/10, obtain the exact text, encode it as UTF-8 with LF line endings, and compare its SHA-256 with the value above. The current text hash was calculated from the text pasted in this conversation; compare with an exact Telegram export before treating it as a byte-for-byte capture of Telegram's stored message.
+- Image verification method: compare the SHA-256 of a file downloaded from https://t.me/aster_research/9 with the value above. The second download matched exactly.
+- Text verification: open https://t.me/aster_research/10, obtain the exact text, encode it as UTF-8 with LF line endings, and compare its SHA-256 with the value above. The current text hash was calculated from the text pasted in this conversation; an exact Telegram export is still needed for byte-for-byte verification against the platform message.
 
 ### Pending records
 
