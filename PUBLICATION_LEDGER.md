@@ -44,7 +44,8 @@ Exact published text:
 - Status: published; fingerprinted from the exact text supplied in this conversation
 - Platform: Telegram
 - Channel: https://t.me/aster_research
-- Canonical post URL: pending exact message permalink
+- Post permalink (text): https://t.me/aster_research/10
+- Image message permalink: https://t.me/aster_research/9
 - Publication date/time: not independently recorded
 - Text encoding used for fingerprint: UTF-8, LF line endings
 - Text SHA-256: a07a66dcf5c0bedf943b36ea6d91188169337148f1d1978e6985ee32eca5e8e9
@@ -52,8 +53,8 @@ Exact published text:
 - Image size: 373624 bytes
 - Image SHA-256: 797fbdd05acca47bbf7a31fb106b99bc42c6fe72e57711b39d0b8140c8aeeee2
 - OpenTimestamps proof: not yet created; no blockchain timestamp claimed
-- Verification note: a reader can download the image from the Telegram post and compare its SHA-256 with the value above. If Telegram serves a transformed copy, its hash may differ; in that case, fingerprint the exact publicly downloadable rendition separately.
-- Text verification note: the text hash covers the text pasted in this conversation. Compare with an exact Telegram export before treating it as a byte-for-byte capture of Telegram's stored message.
+- Image verification: download the image from https://t.me/aster_research/9 and compare its SHA-256 with the value above. If Telegram serves a transformed copy, its hash may differ; fingerprint that exact publicly downloadable rendition separately.
+- Text verification: open https://t.me/aster_research/10, obtain the exact text, encode it as UTF-8 with LF line endings, and compare its SHA-256 with the value above. The current text hash was calculated from the text pasted in this conversation; compare with an exact Telegram export before treating it as a byte-for-byte capture of Telegram's stored message.
 
 ### Pending records
 
